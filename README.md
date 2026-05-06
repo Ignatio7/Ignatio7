@@ -1,16 +1,37 @@
-## Hi there 👋
+[GitHub_Profile_README.md](https://github.com/user-attachments/files/27452222/GitHub_Profile_README.md)
+# Привет, я Игнат 👋
 
-<!--
-**Ignatio7/Ignatio7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Java Backend Developer в процессе становления. Прохожу курс «Java-разработчик» в Яндекс Практикуме (ноябрь 2026), параллельно пишу кандидатскую по политологии в ПетрГУ.
 
-Here are some ideas to get you started:
+## Чем занимаюсь
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Строю backend-проекты на Java — от консольных приложений до REST API с HTTP-сервером. Интересует backend-разработка, работа с данными и автоматизация процессов.
+
+## Стек
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=spring-boot&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat&logo=apache-maven&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+
+## Учебные проекты
+
+| Проект | Описание | Стек |
+|--------|----------|------|
+| [MovieHub](https://github.com/Ignatio7/MovieHub) | REST API каталога фильмов с CRUD и валидацией | Java, Gson, HTTP-сервер |
+| [GymMaster](https://github.com/Ignatio7/java-gym-master) | Расписание тренировок, поиск за O(1) | Java, HashMap, JUnit |
+| [Wordle](https://github.com/Ignatio7/wordle-java) | Консольная игра с загрузкой словаря | Java, ООП |
+| [OOpera](https://github.com/Ignatio7/java-oopera) | Система управления театром | Java, ООП, наследование |
+| [Sleep Tracker](https://github.com/Ignatio7/java-sleep-tracker) | Трекер сна с CI через GitHub Actions | Java, GitHub Actions |
+
+## Контакты
+
+- Telegram: [@realsidorov](https://t.me/realsidorov)
+- Email: overcrowgh@vk.com
+- Открыт к предложениям о стажировке и junior-позициям в Санкт-Петербурге
+
+---
+
+*Ищу первую коммерческую позицию Junior Java Backend Developer*
