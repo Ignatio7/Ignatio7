@@ -29,8 +29,8 @@ Java Backend Developer в процессе становления. Прохож�
 ## Контакты
 
 - Telegram: [@realsidorov](https://t.me/realsidorov)
-- Email: overcrowgh@vk.com
-- Открыт к предложениям о стажировке и junior-позициям в Санкт-Петербурге
+- Email: ignacy.sidorov@yandex.ru
+- Открыт к предложениям о стажировке и junior-позициям 
 
 ---
 
