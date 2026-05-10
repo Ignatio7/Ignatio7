@@ -1,4 +1,3 @@
-[GitHub_Profile_README.md](https://github.com/user-attachments/files/27452222/GitHub_Profile_README.md)
 # Привет, я Игнат 👋
 
 Java Backend Developer в процессе становления. Прохожу курс «Java-разработчик» в Яндекс Практикуме (ноябрь 2026), параллельно пишу кандидатскую по политологии в ПетрГУ.
@@ -20,6 +19,7 @@ Java Backend Developer в процессе становления. Прохож�
 
 | Проект | Описание | Стек |
 |--------|----------|------|
+| [Filmorate](https://github.com/Ignatio7/java-filmorate) | REST API для фильмов: лайки, друзья, рейтинг популярности, сервисно-хранилищная архитектура | Java, Spring Boot, Maven, Lombok |
 | [MovieHub](https://github.com/Ignatio7/MovieHub) | REST API каталога фильмов с CRUD и валидацией | Java, Gson, HTTP-сервер |
 | [GymMaster](https://github.com/Ignatio7/java-gym-master) | Расписание тренировок, поиск за O(1) | Java, HashMap, JUnit |
 | [Wordle](https://github.com/Ignatio7/wordle-java) | Консольная игра с загрузкой словаря | Java, ООП |
