@@ -34,4 +34,4 @@ Java Backend Developer. Прохожу курс «Java-разработчик» 
 
 ---
 
-*Ищу первую коммерческую позицию Junior Java Backend Developer*
+*Ищу коммерческую позицию Junior Java Backend Developer*
